@@ -1,0 +1,435 @@
+[
+  {
+    "id": "asdasdf34asda43242asd",
+    "recipeName": "Mercimek Çorbası",
+    "category": "Çorba",
+    "ingredients": [
+      "1 su bardağı mercimek",
+      "2 su bardağı su",
+      " 1 tk tuz",
+      " 3 yk yağ",
+      "soğan",
+      "Havuç",
+      "Patates"
+    ],
+    "instructions": [
+      "Mercimeği yıkayın ve süzün.",
+      "Soğanı doğrayın",
+      " havuç ve patatesi küçük küpler halinde kesin.",
+      "Sıvı yağı bir tencerede ısıtın",
+      " doğranmış soğanı ekleyin ve pembeleşene kadar kavurun.",
+      "Havuç ve patatesi ekleyip birkaç dakika daha kavurun.",
+      "Mercimeği ekleyin",
+      " suyu ekleyin ve kaynamaya bırakın.",
+      "Kaynadıktan sonra altını kısıp tencerenin kapağını kapatın",
+      " mercimekler iyice yumuşayana kadar pişirin.",
+      "Çorbayı blenderdan geçirin",
+      " tuz ve baharatları ekleyin.",
+      "Limon suyu ile servis yapın."
+    ],
+    "recipeTime": "20",
+    "servingSuggestion": "Mercimek çorbası, yanında taze ekmekle servis edilebilir.",
+    "image": "https://t3.ftcdn.net/jpg/14/86/95/86/240_F_1486958602_EsmzLhSyLMgWrSWvFpTQFVOxuuAzpZ3L.jpg"
+  },
+  {
+    "id": "asdasda43242dsfgdfhg",
+    "recipeName": "Spagetti Bolognese",
+    "category": "Ana Yemek",
+    "ingredients": [
+      "400 gram spagetti",
+      "300 gram kıyma",
+      "1 adet soğan",
+      "2 diş sarımsak",
+      "1 kutu (400 gram) ezilmiş domates",
+      "2 yemek kaşığı domates salçası",
+      "1 tatlı kaşığı kurutulmuş kekik",
+      "1 tatlı kaşığı kurutulmuş fesleğen",
+      "Tuz ve karabiber, damak zevkine göre",
+      "Rendelenmiş parmesan peyniri garnitür için"
+    ],
+    "instructions": [
+      "Spagettiyi paket üzerindeki talimatlara göre haşlayın.",
+      "Bir tavada ince doğranmış soğanı ve ezilmiş sarımsağı yumuşayana kadar soteleyin.",
+      "Kıymayı ekleyin ve kahverengileşene kadar pişirin.",
+      "Ezilmiş domates",
+      " domates salçası",
+      " kekik",
+      " fesleğen",
+      " tuz ve karabiberi ekleyin.",
+      "Sosu 20-30 dakika kadar kaynatın",
+      " kıvam alana kadar pişirin.",
+      "Haşlanmış spagetti ile servis yapın",
+      " üzerine rendelenmiş parmesan peyniri serpin.",
+      "Spagetti Bolognese'nin tadını çıkarın!"
+    ],
+    "recipeTime": "45",
+    "servingSuggestion": "Spagetti Bolognese'yi sarımsaklı ekmek veya yeşillik salata ile servis edebilirsiniz.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW8Ws1IsKfUPl4NVnhalBUgwguUy7eKA3Nmw&s"
+  },
+  {
+    "id": "ajsd723jasd72jasd823",
+    "recipeName": "Karnıyarık",
+    "category": "Ana Yemek",
+    "ingredients": [
+      "5 adet patlıcan",
+      "300 gram kıyma",
+      "1 adet soğan",
+      "2 adet domates",
+      "2 adet yeşil biber",
+      "3 yemek kaşığı sıvı yağ",
+      "1 yemek kaşığı salça",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "1 su bardağı su"
+    ],
+    "instructions": [
+      "Patlıcanları alacalı soyun ve ortadan yararak kızartın.",
+      "Soğanı ve biberi doğrayın, domatesleri küçük küpler halinde kesin.",
+      "Sıvı yağı bir tavada ısıtın, doğranmış soğanı ekleyip pembeleşene kadar kavurun.",
+      "Kıymayı ekleyin ve kavurmaya devam edin.",
+      "Biber ve domatesleri ekleyin, salçayı ilave edin ve karıştırın.",
+      "Tuz ve karabiberi ekleyin, biraz su ekleyerek harcı pişirin.",
+      "Kızartılmış patlıcanların içine harcı doldurun ve tepsiye dizin.",
+      "Üzerine su ekleyip 180 derecede önceden ısıtılmış fırında 20 dakika pişirin."
+    ],
+    "recipeTime": 60,
+    "servingSuggestion": "Karnıyarık, yanında pilav ve cacıkla servis edilebilir.",
+    "image": "data:image/jpeg;base64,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"
+  },
+  {
+    "id": "hsjdkf82jasd728jashd",
+    "recipeName": "Şakşuka",
+    "category": "Meze",
+    "ingredients": [
+      "3 adet patlıcan",
+      "2 adet yeşil biber",
+      "2 adet kırmızı biber",
+      "3 adet domates",
+      "2 diş sarımsak",
+      "3 yemek kaşığı zeytinyağı",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber"
+    ],
+    "instructions": [
+      "Patlıcanları küp küp doğrayın ve tuzlu suda bekletin.",
+      "Biberleri doğrayın, domatesleri rendeleyin.",
+      "Patlıcanları yıkayıp kurulayın ve kızartın.",
+      "Zeytinyağını bir tavada ısıtın, doğranmış biberleri kavurun.",
+      "Rendelenmiş domatesleri ekleyin ve pişirin.",
+      "Kızarmış patlıcanları ekleyin, tuz ve karabiberi ilave edin.",
+      "Karışımı karıştırıp bir servis tabağına alın."
+    ],
+    "recipeTime": 45,
+    "servingSuggestion": "Şakşuka, üzerine yoğurt dökülerek servis edilebilir.",
+    "image": "https://t4.ftcdn.net/jpg/04/07/78/55/240_F_407785571_hrRG3gmmBhxyQnpW5fviJSycg9MFIZaq.jpg"
+  },
+  {
+    "recipeName": "Vişne Suyu",
+    "category": "İçecek",
+    "recipeTime": "14",
+    "servingSuggestion": "bardakta...\n",
+    "ingredients": [
+      "vişne",
+      "su"
+    ],
+    "instructions": [
+      "vişneyi.."
+    ],
+    "image": "https://t4.ftcdn.net/jpg/13/37/34/61/240_F_1337346120_8xD1jTk8ngT5am0qvu3pKCeoartYBciL.jpg",
+    "id": "682b6aa3-6e61-443d-8dad-ff9963338e97"
+  },
+  {
+    "recipeName": "Kısır",
+    "category": "Salata",
+    "ingredients": [
+      "2 su bardağı ince bulgur",
+      "1 demet taze soğan",
+      "1 demet maydanoz",
+      "1 adet salatalık",
+      "2 adet domates",
+      "3 yemek kaşığı zeytinyağı",
+      "1 yemek kaşığı nar ekşisi",
+      "1 tatlı kaşığı tuz",
+      "Yarım çay kaşığı karabiber",
+      "1 su bardağı sıcak su"
+    ],
+    "instructions": [
+      "Bulguru derin bir kaba alın ve üzerine sıcak suyu ekleyip kapağını kapatın.",
+      "Soğan, maydanoz, salatalık ve domatesi küçük küçük doğrayın.",
+      "Şişen bulguru karıştırın ve doğranmış malzemeleri ekleyin.",
+      "Zeytinyağı, nar ekşisi, tuz ve karabiberi ekleyip iyice karıştırın.",
+      "Servis tabağına alıp soğuk olarak servis yapın."
+    ],
+    "recipeTime": 20,
+    "servingSuggestion": "Kısır, marul yaprakları ile birlikte servis edilebilir.",
+    "id": "70759435-a81c-4a59-be09-236d378debd1",
+    "image": "https://t4.ftcdn.net/jpg/05/77/63/91/240_F_577639192_uNmoyzVOfhqCDaTFypElIW1BVP86vcR7.jpg"
+  },
+  {
+    "id": "b7c3fa1d-1234-4af9-8b2c-11a2a2b3f4d5",
+    "recipeName": "Tavuklu Pilav",
+    "category": "Ana Yemek",
+    "ingredients": [
+      "2 su bardağı pirinç",
+      "300 gram tavuk göğsü",
+      "1 adet soğan",
+      "2 yemek kaşığı tereyağı",
+      "1 yemek kaşığı sıvı yağ",
+      "4 su bardağı sıcak su",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuk göğsünü kuşbaşı doğrayın ve tuz‑karabiber ile marine edin.",
+      "Soğanı yemeklik doğrayıp tereyağı ve sıvı yağda pembeleşene kadar kavurun.",
+      "Tavukları ekleyip rengi dönene kadar soteleyin.",
+      "Pirinci yıkayıp tencereye ekleyin, kavurmaya devam edin.",
+      "Sıcak suyu ekleyip kapağı kapatın ve pirinçler suyunu çekinceye kadar pişirin.",
+      "Kısık ateşte demlenmeye bırakın ve sıcak servis edin."
+    ],
+    "recipeTime": 40,
+    "servingSuggestion": "Yoğurt veya turşu ile lezzetli bir eşlikçi olur.",
+    "image": "https://t4.ftcdn.net/jpg/01/16/39/43/240_F_116394313_b0QtIFUfc0AifshQoEdJfgrL2Ap7wSsN.jpg"
+  },
+  {
+    "id": "c8d4fb2e-2345-5bf1-9c3d-22b3b5c6e7f8",
+    "recipeName": "Zeytinyağlı Barbunya",
+    "category": "Zeytinyağlı",
+    "ingredients": [
+      "500 gram barbunya",
+      "1 adet soğan",
+      "2 adet domates",
+      "3 yemek kaşığı zeytinyağı",
+      "1 tatlı kaşığı şeker",
+      "Tuz"
+    ],
+    "instructions": [
+      "Barbunyaları temizleyip yıkayın.",
+      "Soğanı yemeklik doğrayıp zeytinyağında kavurun.",
+      "Domatesleri doğrayıp tencereye ekleyin.",
+      "Barbunyaları ilave edin, biraz su, tuz ve şekeri ekleyin.",
+      "Kısık ateşte barbunyalar yumuşayana kadar pişirin.",
+      "Soğuk olarak servis edin."
+    ],
+    "recipeTime": 50,
+    "servingSuggestion": "Dereotu ile servis edildiğinde harika olur.",
+    "image": "https://t3.ftcdn.net/jpg/03/89/02/90/240_F_389029050_NCFebUXns22Y6YCAWvUKfkJkIluDQmYe.jpg"
+  },
+  {
+    "id": "d9e5fc3f-3456-6cf2-0d4e-33c4c7d8e9f0",
+    "recipeName": "Balık Buğulama",
+    "category": "Ana Yemek",
+    "ingredients": [
+      "2 dilim levrek ",
+      "1 limon",
+      "1 adet soğan",
+      "2 yemek kaşığı zeytinyağı",
+      "Maydanoz",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Balıkları tuz‑karabiber ile marine edin ve limon suyu gezdirin.",
+      "Soğanı halka doğrayın ve fırın kabına yayın.",
+      "Balıkları soğanların üzerine yerleştirin.",
+      "Zeytinyağı gezdirin ve üzerine limon dilimi koyun.",
+      "180°C fırında 20‑25 dakika kadar pişirin.",
+      "Maydanoz serpip sıcak servis edin."
+    ],
+    "recipeTime": 40,
+    "servingSuggestion": "Haşlanmış sebzelerle birlikte sunulabilir.",
+    "image": "https://t4.ftcdn.net/jpg/12/97/88/91/240_F_1297889146_Dob9lpvEsGc4E9djCB4XjElB4rVg8H0t.jpg"
+  },
+  {
+    "id": "e0f6ad4b-4567-7de3-1e5f-44d5d8f9a0b1",
+    "recipeName": "Yoğurtlu Patates Salatası",
+    "category": "Salata",
+    "ingredients": [
+      "4 adet haşlanmış patates",
+      "1 su bardağı yoğurt",
+      "2 diş sarımsak",
+      "2 yemek kaşığı mayonez",
+      "Tuz, karabiber",
+      "Dereotu"
+    ],
+    "instructions": [
+      "Patatesleri küp küp doğrayın ve soğumaya bırakın.",
+      "Yoğurt, dövülmüş sarımsak ve mayonezi karıştırın.",
+      "Patatesleri yoğurtlu karışıma ekleyip karıştırın.",
+      "Tuz ve karabiber ile tatlandırın.",
+      "Üzerine dereotu serpek ve soğuk olarak servis edin."
+    ],
+    "recipeTime": 25,
+    "servingSuggestion": "Izgara etlerin yanına çok yakışır.",
+    "image": "https://t3.ftcdn.net/jpg/16/26/75/62/240_F_1626756286_ZM0zFxF3iaX1XRCQrB5GsOTOZZ34NGkC.jpg"
+  },
+  {
+    "id": "f1a7be5c-5678-8ef4-2f6g-55e6f9g0h1i2",
+    "recipeName": "Mantı",
+    "category": "Ana Yemek",
+    "ingredients": [
+      "Hamur için un",
+      "kıyma, soğan, tuz, karabiber",
+      "Üzeri için yoğurt, sarımsak, pul biber, tereyağı"
+    ],
+    "instructions": [
+      "Hamuru açıp küçük kareler kesin.",
+      "Kıymayı soğanla karıştırıp harç hazırlayın.",
+      "Hamurların ortasına harç koyup kapatın.",
+      "Haşlayıp süzün.",
+      "Yoğurt ve sarımsağı karıştırın, üzerine sos gezdirin.",
+      "Tereyağında pul biberi kavurup üzerine dökün."
+    ],
+    "recipeTime": 90,
+    "servingSuggestion": "Yoğurt ve sosunun dengesi mükemmeldir.",
+    "image": "https://t4.ftcdn.net/jpg/04/32/44/55/240_F_432445585_3D3VRytkzL5z94RHLdEgYthaXI21LjyE.jpg"
+  },
+  {
+    "id": "g2b8cf6d-6789-9fg5-3h7i-66f7g0h1j2k3",
+    "recipeName": "Baklava",
+    "category": "Tatlı",
+    "ingredients": [
+      "1 paket baklavalık yufka",
+      "200 gram ceviz içi",
+      "Tereyağı",
+      "Şerbet için şeker, su, limon"
+    ],
+    "instructions": [
+      "Yufkaları tereyağı ile kat kat dizin.",
+      "Aralarına ceviz serpin.",
+      "İnce dilimleyip fırına verin.",
+      "Şerbeti hazırlayıp fırından çıkınca dökün.",
+      "Şerbeti çekince servis edin."
+    ],
+    "recipeTime": 60,
+    "servingSuggestion": "Kaymak veya dondurma ile harika olur.",
+    "image": "https://t4.ftcdn.net/jpg/14/48/45/65/240_F_1448456526_IyEkVrhKUr3aVFSvkDrSjMnhGpMgGcx6.jpg"
+  },
+  {
+    "id": "h3j9k2l1-u2v3-w4x5-y6z7-89ab0c1d2e3f",
+    "recipeName": "Ispanaklı Börek",
+    "category": "Atıştırmalık",
+    "ingredients": [
+      "3 adet yufka",
+      "500 g ıspanak",
+      "1 adet soğan",
+      "2 yemek kaşığı sıvı yağ",
+      "100 g beyaz peynir",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Ispanakları yıkayıp doğrayın, soğanı kavurun.",
+      "Ispanak ve peynirle harç oluşturun.",
+      "Yufkaları açıp harçla sarın.",
+      "180 °C fırında 25–30 dakika pişirin."
+    ],
+    "recipeTime": 45,
+    "servingSuggestion": "Çayla birlikte sıcak servis edin.",
+    "image": "https://t3.ftcdn.net/jpg/14/20/65/44/240_F_1420654481_QUrSN12K9ffS8XWcgo3JAUqWO0UAwQjw.jpg"
+  },
+  {
+    "id": "i4k0l3m2-n3o4-p5q6-r7s8-90ab1c2d3e4f",
+    "recipeName": "Patlıcan Musakka",
+    "category": "Ana Yemek",
+    "ingredients": [
+      "2 adet patlıcan",
+      "250 g kıyma",
+      "1 adet soğan",
+      "2 yemek kaşığı domates salçası",
+      "2 adet domates",
+      "Tuz, karabiber, sıvı yağ"
+    ],
+    "instructions": [
+      "Patlıcanları dilimleyip kızartın.",
+      "Soğan ve kıymayı kavurun, salça ve domates ekleyin.",
+      "Patlıcanları kat kat dizip sosu gezdirin.",
+      "180 °C fırında 20 dakika pişirin."
+    ],
+    "recipeTime": 50,
+    "servingSuggestion": "Pirinç pilavı ile servis edilir.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStf3QsK8rW4R_SFlySDoGrGUdORFyQhdvmvw&s"
+  },
+  {
+    "id": "j5l1m4n3-o4p5-q6r7-s8t9-01bc2d3e4f5g",
+    "recipeName": "Zeytinyağlı Enginar",
+    "category": "Zeytinyağlı",
+    "ingredients": [
+      "4 adet enginar",
+      "1 adet havuç",
+      "1 limon suyu",
+      "3 yemek kaşığı zeytinyağı",
+      "Tuz"
+    ],
+    "instructions": [
+      "Enginarları limonlu suda bekletin.",
+      "Havuçları dilimleyip tencereye dizin.",
+      "Enginarları üzerine yerleştirin, zeytinyağı ve su ekleyin.",
+      "Kısık ateşte 30 dakika pişirin."
+    ],
+    "recipeTime": 45,
+    "servingSuggestion": "Dereotu ile süsleyerek soğuk servis edin.",
+    "image": "https://t3.ftcdn.net/jpg/10/30/11/44/240_F_1030114414_DdoAZ6Hla7xGkx5MKxG7GifYdvTuR7mG.jpg"
+  },
+  {
+    "id": "k6m2n5o4-p5q6-r7s8-t9u0-12cd3e4f5g6h",
+    "recipeName": "Fırında Sebze Graten",
+    "category": "Yan Yemek",
+    "ingredients": [
+      "1 adet patates",
+      "1 adet kabak",
+      "1 adet havuç",
+      "1 su bardağı süt",
+      "50 g rendelenmiş kaşar peyniri",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Sebzeleri dilimleyin ve fırın kabına dizin.",
+      "Süt ve baharatları karıştırıp dökün.",
+      "Üzerine peynir serpin ve 180 °C’de 30 dakika fırınlayın."
+    ],
+    "recipeTime": 40,
+    "servingSuggestion": "Izgara etlerin yanında harika bir eşlikçidir.",
+    "image": "https://t4.ftcdn.net/jpg/09/40/34/89/240_F_940348975_2M6smBEO1pSEJYOL956PXwErJHTDgI96.jpg"
+  },
+  {
+    "id": "l7n3o6p5-q6r7-s8t9-u0v1-23de4f5g6h7i",
+    "recipeName": "Kremalı Mantarlı Tavuk",
+    "category": "Ana Yemek",
+    "ingredients": [
+      "2 adet tavuk göğsü",
+      "200 g mantar",
+      "1 küçük soğan",
+      "1 su bardağı krema",
+      "2 yemek kaşığı sıvı yağ",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Tavuğu parçalayın, soğan ve mantarla kavurun.",
+      "Kremayı ekleyin ve kısık ateşte 10 dakika pişirin.",
+      "Tuz ve baharatları ekleyip karıştırın."
+    ],
+    "recipeTime": 35,
+    "servingSuggestion": "Pilav veya makarna ile servis edilebilir.",
+    "image": "https://t4.ftcdn.net/jpg/03/03/29/35/240_F_303293542_Ta3yK3ZzdCKp0YoxLg6wjVQdAUc0L97f.jpg"
+  },
+  {
+    "id": "m8o4p7q6-r7s8-t9u0-v1w2-34ef5g6h7i8j",
+    "recipeName": "Fırında Kabak Mücver",
+    "category": "Sebze",
+    "ingredients": [
+      "3 adet kabak",
+      "2 adet yumurta",
+      "1/2 su bardağı un",
+      "1/2 su bardağı süt",
+      "50 g beyaz peynir",
+      "Tuz, karabiber"
+    ],
+    "instructions": [
+      "Kabakları rendeleyip suyunu alın.",
+      "Tüm malzemeleri karıştırın.",
+      "Karışımı fırın kabına dökün.",
+      "180 °C’de 25 dakika pişirin."
+    ],
+    "recipeTime": 35,
+    "servingSuggestion": "Yoğurtla birlikte servis edebilirsiniz.",
+    "image": "https://t3.ftcdn.net/jpg/04/19/14/38/240_F_419143894_PZCUAUx9YWncG9uprQtdWyEmbdR6jtfy.jpg"
+  }
+]
